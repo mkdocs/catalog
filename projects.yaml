@@ -1052,6 +1052,11 @@ projects:
   pypi_id: mkdocs-coverage
   labels: [plugin]
   category: integrations
+- name: Plandalf
+  mkdocs_plugin: plandalf
+  github_id: plandalf/mkdocs-plandalf
+  labels: [plugin]
+  category: integrations
 - name: MkDocs Backend for Foliant
   github_id: foliant-docs/foliantcontrib.mkdocs
   pypi_id: foliantcontrib.mkdocs
