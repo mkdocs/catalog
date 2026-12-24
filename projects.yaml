@@ -1106,6 +1106,11 @@ projects:
   pypi_id: mkdocs-copy-to-llm
   labels: [plugin]
   category: integrations
+- name: mkdocs-grades-reviews
+  mkdocs_plugin: grades-reviews
+  github_id: smart-sites/mkdocs-grades-reviews
+  labels: [plugin]
+  category: integrations
 
 - name: Autolink References
   mkdocs_plugin: autolink_references
