@@ -1712,6 +1712,13 @@ projects:
   pypi_id: mkdocs-pdf-with-js-plugin
   labels: [plugin]
   category: site-conversion
+- name: mkdocs-fullbleed
+  mkdocs_plugin: fullbleed
+  github_id: fullbleed-engine/fullbleed-official
+  pypi_id: mkdocs-fullbleed
+  description: Build a single PDF handbook from MkDocs pages with a linked table of contents and chapter bookmarks.
+  labels: [plugin]
+  category: site-conversion
 - name: helm
   mkdocs_plugin: helm-repo
   github_id: M00nF1sh/mkdocs-helm
